@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>守守 Goldie — 你的癫痫守护伙伴</title>
+<meta name="description" content="守守（Goldie）是一款温暖的癫痫健康管理 App：用药提醒、发作记录、病历存档、放松练习。数据完全保存在你的手机上。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐕</text></svg>">
+<style>
+:root{
+  --green:#58cc02;--green-dark:#46a302;--cream:#fff8e7;--ink:#3c3c28;
+  --card:#ffffff;--bg:#f7f9f3;--muted:#7a7a68;--line:#e6e8de;
+}
+@media (prefers-color-scheme: dark){
+  :root{--cream:#2a2a20;--ink:#f0f0e4;--card:#26261e;--bg:#1b1b14;--muted:#a8a894;--line:#3a3a2e;}
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:var(--green);color:#fff;padding:56px 0 64px;text-align:center;border-radius:0 0 36px 36px}
+header .dog{font-size:72px;line-height:1}
+header h1{font-size:2.2rem;margin:12px 0 6px;font-weight:800}
+header p.tag{font-size:1.1rem;opacity:.95}
+.langbar{text-align:right;padding:14px 0}
+.langbar button{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 16px;font-size:.9rem;color:var(--ink);cursor:pointer;font-weight:600}
+.langbar button.active{background:var(--green);border-color:var(--green);color:#fff}
+main{padding:36px 0 24px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:28px;margin-bottom:20px;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.card h2{font-size:1.25rem;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.card h2 .em{font-size:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.badge{display:inline-block;background:var(--cream);border-radius:12px;padding:4px 12px;font-size:.85rem;color:var(--muted);margin:4px 6px 0 0}
+.disclaimer{background:var(--cream);border-radius:20px;padding:20px 24px;font-size:.92rem;color:var(--muted);margin:8px 0 28px}
+footer{padding:28px 0 48px;text-align:center;color:var(--muted);font-size:.9rem}
+footer a{color:var(--green-dark);text-decoration:none;font-weight:600}
+[data-lang]{display:none}
+html[data-active="zh"] [data-lang="zh"]{display:block}
+html[data-active="en"] [data-lang="en"]{display:block}
+span[data-lang],a[data-lang]{display:none}
+html[data-active="zh"] span[data-lang="zh"],html[data-active="zh"] a[data-lang="zh"]{display:inline}
+html[data-active="en"] span[data-lang="en"],html[data-active="en"] a[data-lang="en"]{display:inline}
+</style>
+</head>
+<body>
+<div class="wrap langbar">
+  <button id="btn-zh" onclick="setLang('zh')">中文</button>
+  <button id="btn-en" onclick="setLang('en')">English</button>
+</div>
+
+<header>
+  <div class="dog">🐕‍🦺</div>
+  <h1><span data-lang="zh">守守</span><span data-lang="en">Goldie</span></h1>
+  <p class="tag">
+    <span data-lang="zh">你的癫痫守护伙伴 · 像游戏一样轻松管理健康</span>
+    <span data-lang="en">Your epilepsy care companion — health management that feels like a game</span>
+  </p>
+</header>
+
+<main class="wrap">
+  <div data-lang="zh">
+    <div class="card">
+      <h2><span class="em">🐾</span>守守是谁？</h2>
+      <p>守守的原型是一只金毛癫痫辅助犬。它陪伴你完成每天的健康小任务：按时吃药、记录发作、整理病历、放松心情。没有冰冷的医疗感，只有温暖的陪伴和正向的鼓励。</p>
+      <div>
+        <span class="badge">🔒 数据完全存在你的手机</span>
+        <span class="badge">🚫 无账号 · 无广告 · 无追踪</span>
+        <span class="badge">🌍 支持中/英/西/法/阿 5 种语言</span>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card"><h2><span class="em">💊</span>用药打卡</h2><p>按时吃药像游戏闯关：一天多次服药自动分组，完成有庆祝动画，漏服可以快速补记。连续打卡天数和小组件让坚持看得见。</p></div>
+      <div class="card"><h2><span class="em">📔</span>发作记录</h2><p>用最少的操作记下发作的时间、时长、诱因和意识状态。"安全天数"替代冷冰冰的统计，让每一天的平安都被看见。</p></div>
+      <div class="card"><h2><span class="em">📁</span>看病管理</h2><p>拍照存档病历、化验单和检查报告，记录下次复诊时间和要问医生的问题，复诊不慌张。</p></div>
+      <div class="card"><h2><span class="em">🌬️</span>放松练习</h2><p>呼吸、渐进式肌肉放松、身体扫描、着陆练习四种模式，语音引导会跟随你的呼吸节奏，帮你在紧张时刻找回平静。</p></div>
+      <div class="card"><h2><span class="em">🛡️</span>守护圈</h2><p>紧急联系人一键拨打，急救信息卡一键复制给身边的人，App 使用中还能帮你留意疑似跌倒。</p></div>
+      <div class="card"><h2><span class="em">❤️</span>健康 App 集成</h2><p>可选择读取睡眠数据帮你发现诱因，放松练习和发作记录也可以写入苹果健康，方便与医生分享。</p></div>
+    </div>
+    <div class="disclaimer">⚕️ 守守是一款健康记录工具，不提供医疗建议、诊断或治疗。App 内的药物信息仅供参考，任何用药调整请务必遵循医生指导。紧急情况请立即拨打当地急救电话。</div>
+  </div>
+
+  <div data-lang="en">
+    <div class="card">
+      <h2><span class="em">🐾</span>Meet Goldie</h2>
+      <p>Goldie is inspired by a real golden retriever seizure-response dog. It keeps you company through your daily health routine: taking medication on time, logging seizures, organizing medical records, and winding down with relaxation exercises — warm encouragement instead of clinical coldness.</p>
+      <div>
+        <span class="badge">🔒 All data stays on your phone</span>
+        <span class="badge">🚫 No accounts · No ads · No tracking</span>
+        <span class="badge">🌍 Available in 5 languages</span>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card"><h2><span class="em">💊</span>Medication</h2><p>Taking meds feels like completing quests: multiple daily doses are grouped automatically, celebrations reward every dose, and missed ones are easy to catch up. Streaks and widgets keep you motivated.</p></div>
+      <div class="card"><h2><span class="em">📔</span>Seizure log</h2><p>Record when a seizure happened, how long it lasted, possible triggers and consciousness — with minimal taps. "Safe days" celebrates every day that goes well.</p></div>
+      <div class="card"><h2><span class="em">📁</span>Medical records</h2><p>Photograph and archive prescriptions, lab results and reports. Track your next appointment and what to ask your doctor.</p></div>
+      <div class="card"><h2><span class="em">🌬️</span>Relaxation</h2><p>Breathing, progressive muscle relaxation, body scan and grounding — with voice guidance that follows your actual breathing rhythm.</p></div>
+      <div class="card"><h2><span class="em">🛡️</span>Guard circle</h2><p>One-tap calls to emergency contacts, a copyable first-aid info card for bystanders, and fall awareness while the app is open.</p></div>
+      <div class="card"><h2><span class="em">❤️</span>Health app</h2><p>Optionally read sleep data to spot triggers, and save relaxation sessions and seizure records to Apple Health to share with your doctor.</p></div>
+    </div>
+    <div class="disclaimer">⚕️ Goldie is a health tracking tool. It does not provide medical advice, diagnosis or treatment. Medication information in the app is for reference only — always follow your doctor's instructions. In an emergency, call your local emergency number immediately.</div>
+  </div>
+</main>
+
+<footer class="wrap">
+  <p>
+    <a href="privacy.html"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+    &nbsp;·&nbsp;
+    <span data-lang="zh">支持邮箱：</span><span data-lang="en">Support: </span><a href="mailto:tonybingpoon@gmail.com">tonybingpoon@gmail.com</a>
+  </p>
+  <p>© 2026 守守 Goldie · EpiCare</p>
+</footer>
+
+<script>
+function setLang(l){
+  document.documentElement.setAttribute('data-active', l);
+  document.documentElement.lang = l === 'zh' ? 'zh-Hans' : 'en';
+  document.getElementById('btn-zh').classList.toggle('active', l==='zh');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  try{localStorage.setItem('lang', l)}catch(e){}
+}
+var saved = null;
+try{saved = localStorage.getItem('lang')}catch(e){}
+setLang(saved || ((navigator.language||'').toLowerCase().indexOf('zh')===0 ? 'zh' : 'en'));
+</script>
+</body>
+</html>
