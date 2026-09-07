@@ -1,155 +1,257 @@
-<!DOCTYPE html>
-<html lang="zh-Hans">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>隐私政策 · 守守 Goldie</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐕</text></svg>">
-<style>
-:root{
-  --green:#58cc02;--green-dark:#46a302;--cream:#fff8e7;--ink:#3c3c28;
-  --card:#ffffff;--bg:#f7f9f3;--muted:#7a7a68;--line:#e6e8de;
-}
-@media (prefers-color-scheme: dark){
-  :root{--cream:#2a2a20;--ink:#f0f0e4;--card:#26261e;--bg:#1b1b14;--muted:#a8a894;--line:#3a3a2e;}
-}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px}
-header{background:var(--green);color:#fff;padding:32px 0;text-align:center;border-radius:0 0 28px 28px}
-header h1{font-size:1.6rem;font-weight:800}
-header a{color:#fff;opacity:.9;font-size:.9rem;text-decoration:none}
-.langbar{text-align:right;padding:14px 0}
-.langbar button{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 16px;font-size:.9rem;color:var(--ink);cursor:pointer;font-weight:600}
-.langbar button.active{background:var(--green);border-color:var(--green);color:#fff}
-main{padding:32px 0 48px}
-h2{font-size:1.15rem;margin:28px 0 8px;color:var(--green-dark)}
-p,li{font-size:.98rem;margin-bottom:8px}
-ul{padding-left:22px;margin-bottom:8px}
-.meta{color:var(--muted);font-size:.9rem}
-.hl{background:var(--cream);border-radius:16px;padding:16px 20px;margin:16px 0;font-weight:600}
-footer{padding:0 0 48px;text-align:center;color:var(--muted);font-size:.9rem}
-footer a{color:var(--green-dark);text-decoration:none;font-weight:600}
-[data-lang]{display:none}
-html[data-active="zh"] [data-lang="zh"]{display:block}
-html[data-active="en"] [data-lang="en"]{display:block}
-span[data-lang]{display:none}
-html[data-active="zh"] span[data-lang="zh"]{display:inline}
-html[data-active="en"] span[data-lang="en"]{display:inline}
-</style>
-</head>
-<body>
-<div class="wrap langbar">
-  <button id="btn-zh" onclick="setLang('zh')">中文</button>
-  <button id="btn-en" onclick="setLang('en')">English</button>
-</div>
+<!doctype html>
+<html lang="zh-Hans" data-active="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>隐私政策 · 守守 Goldie</title>
+    <meta name="theme-color" content="#e3ebd4" />
+    <link rel="icon" href="mascot.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="story.css" />
+  </head>
+  <body class="policy-page">
+    <nav class="island-nav" aria-label="页面导航">
+      <a class="island-home" href="index.html"
+        ><span>←</span><b>守守 Goldie</b></a
+      >
+      <a class="resident-chip" href="https://tokendance.life/"
+        ><span data-lang="zh">返回 TokenDance 岛</span
+        ><span data-lang="en">Back to TokenDance island</span></a
+      >
+      <div class="langbar">
+        <button
+          type="button"
+          data-set-lang="zh"
+          aria-label="切换为中文"
+          aria-pressed="true"
+        >
+          中</button
+        ><button
+          type="button"
+          data-set-lang="en"
+          aria-label="Switch to English"
+          aria-pressed="false"
+        >
+          EN
+        </button>
+      </div>
+    </nav>
+    <header class="policy-header">
+      <img src="mascot.svg" width="62" height="62" alt="" />
+      <h1>
+        <span data-lang="zh">隐私政策</span
+        ><span data-lang="en">Privacy policy</span>
+      </h1>
+      <p>守守 Goldie</p>
+    </header>
+    <main class="policy-content">
+      <div data-lang="zh">
+        <p class="meta">
+          生效日期：2026 年 8 月 13 日 · 适用于「守守 / Goldie」iOS
+          应用（下称"本应用"）
+        </p>
 
-<header>
-  <h1>🐕‍🦺 <span data-lang="zh">守守 · 隐私政策</span><span data-lang="en">Goldie · Privacy Policy</span></h1>
-  <a href="index.html"><span data-lang="zh">← 返回首页</span><span data-lang="en">← Back to home</span></a>
-</header>
+        <div class="hl">
+          一句话总结：你的所有健康数据都只保存在你自己的手机上。我们没有服务器，不收集、不上传、不出售你的任何数据。
+        </div>
 
-<main class="wrap">
-  <div data-lang="zh">
-    <p class="meta">生效日期：2026 年 8 月 13 日 · 适用于「守守 / Goldie」iOS 应用（下称"本应用"）</p>
+        <h2>1. 我们收集哪些数据？</h2>
+        <p>
+          不收集。本应用没有账号系统、没有服务器、没有第三方统计或广告
+          SDK。你在应用内记录的一切信息——包括用药计划与服药记录、发作记录、病历照片、紧急联系人和家人信息、个人档案——全部使用
+          Apple 的本地数据库技术存储在你的设备上，开发者无法访问。
+        </p>
 
-    <div class="hl">一句话总结：你的所有健康数据都只保存在你自己的手机上。我们没有服务器，不收集、不上传、不出售你的任何数据。</div>
+        <h2>2. 苹果健康（HealthKit）</h2>
+        <ul>
+          <li>
+            <strong>读取：</strong
+            >在你明确授权后，本应用可读取你的睡眠数据，仅用于在设备上分析睡眠不足等可能的发作诱因。
+          </li>
+          <li>
+            <strong>写入：</strong
+            >在你明确授权后，本应用可将放松练习保存为正念记录、将发作保存为晕厥记录，便于你与医生分享。
+          </li>
+          <li>
+            健康数据永远不会离开你的设备，不会被用于广告、营销或出售给任何第三方，也不会被用于本政策所述用途之外的任何目的。你可随时在系统"健康"App
+            中撤销授权。
+          </li>
+        </ul>
 
-    <h2>1. 我们收集哪些数据？</h2>
-    <p>不收集。本应用没有账号系统、没有服务器、没有第三方统计或广告 SDK。你在应用内记录的一切信息——包括用药计划与服药记录、发作记录、病历照片、紧急联系人和家人信息、个人档案——全部使用 Apple 的本地数据库技术存储在你的设备上，开发者无法访问。</p>
+        <h2>3. 传感器与设备权限</h2>
+        <ul>
+          <li>
+            <strong>麦克风：</strong
+            >仅在放松练习中用于实时感知呼吸节奏。声音在设备上即时处理，不会被录制、保存或上传。
+          </li>
+          <li>
+            <strong>运动传感器：</strong
+            >仅在应用打开期间用于检测疑似跌倒并提醒你确认安全。
+          </li>
+          <li>
+            <strong>相机与照片：</strong
+            >仅用于拍摄或选取病历资料存档，以及扫描家人的绑定二维码。照片仅保存在你的设备上。
+          </li>
+          <li>
+            <strong>通知：</strong
+            >所有提醒（服药、跌倒确认等）均为设备本地通知，不经过任何服务器。
+          </li>
+        </ul>
 
-    <h2>2. 苹果健康（HealthKit）</h2>
-    <ul>
-      <li><strong>读取：</strong>在你明确授权后，本应用可读取你的睡眠数据，仅用于在设备上分析睡眠不足等可能的发作诱因。</li>
-      <li><strong>写入：</strong>在你明确授权后，本应用可将放松练习保存为正念记录、将发作保存为晕厥记录，便于你与医生分享。</li>
-      <li>健康数据永远不会离开你的设备，不会被用于广告、营销或出售给任何第三方，也不会被用于本政策所述用途之外的任何目的。你可随时在系统"健康"App 中撤销授权。</li>
-    </ul>
+        <h2>4. 数据存储与删除</h2>
+        <p>
+          所有数据仅存储在你的设备本地（含主屏幕小组件通过设备内共享容器读取的摘要信息）。删除本应用即会删除全部应用数据。请注意：目前应用暂不提供云端备份，卸载前请自行留存需要的资料；你写入苹果健康的记录由"健康"App
+          管理，可在其中单独删除。
+        </p>
 
-    <h2>3. 传感器与设备权限</h2>
-    <ul>
-      <li><strong>麦克风：</strong>仅在放松练习中用于实时感知呼吸节奏。声音在设备上即时处理，不会被录制、保存或上传。</li>
-      <li><strong>运动传感器：</strong>仅在应用打开期间用于检测疑似跌倒并提醒你确认安全。</li>
-      <li><strong>相机与照片：</strong>仅用于拍摄或选取病历资料存档，以及扫描家人的绑定二维码。照片仅保存在你的设备上。</li>
-      <li><strong>通知：</strong>所有提醒（服药、跌倒确认等）均为设备本地通知，不经过任何服务器。</li>
-    </ul>
+        <h2>5. 数据共享与第三方</h2>
+        <p>
+          我们不与任何第三方共享你的数据。本应用不包含任何第三方
+          SDK、分析工具或广告服务，正常使用中不产生任何网络请求。
+        </p>
 
-    <h2>4. 数据存储与删除</h2>
-    <p>所有数据仅存储在你的设备本地（含主屏幕小组件通过设备内共享容器读取的摘要信息）。删除本应用即会删除全部应用数据。请注意：目前应用暂不提供云端备份，卸载前请自行留存需要的资料；你写入苹果健康的记录由"健康"App 管理，可在其中单独删除。</p>
+        <h2>6. 儿童隐私</h2>
+        <p>
+          本应用面向一般用户，不针对 13
+          岁以下儿童设计。由于数据完全存储在本地，我们不会（也无法）收集任何儿童个人信息。未成年人请在监护人指导下使用。
+        </p>
 
-    <h2>5. 数据共享与第三方</h2>
-    <p>我们不与任何第三方共享你的数据。本应用不包含任何第三方 SDK、分析工具或广告服务，正常使用中不产生任何网络请求。</p>
+        <h2>7. 医疗免责声明</h2>
+        <p>
+          本应用是健康记录工具，不提供医疗建议、诊断或治疗。应用内的药物信息仅供参考，任何用药调整请务必遵循医生指导。紧急情况请立即拨打当地急救电话。
+        </p>
 
-    <h2>6. 儿童隐私</h2>
-    <p>本应用面向一般用户，不针对 13 岁以下儿童设计。由于数据完全存储在本地，我们不会（也无法）收集任何儿童个人信息。未成年人请在监护人指导下使用。</p>
+        <h2>8. 政策变更</h2>
+        <p>
+          如本政策发生重大变更（例如未来增加云端备份功能），我们会在应用内和本页面显著提示，并在征得你同意后才启用涉及数据传输的新功能。
+        </p>
 
-    <h2>7. 医疗免责声明</h2>
-    <p>本应用是健康记录工具，不提供医疗建议、诊断或治疗。应用内的药物信息仅供参考，任何用药调整请务必遵循医生指导。紧急情况请立即拨打当地急救电话。</p>
+        <h2>9. 联系我们</h2>
+        <p>
+          如对本政策有任何疑问，请联系：<a href="mailto:tonybingpoon@gmail.com"
+            >tonybingpoon@gmail.com</a
+          >
+        </p>
+      </div>
 
-    <h2>8. 政策变更</h2>
-    <p>如本政策发生重大变更（例如未来增加云端备份功能），我们会在应用内和本页面显著提示，并在征得你同意后才启用涉及数据传输的新功能。</p>
+      <div data-lang="en">
+        <p class="meta">
+          Effective date: August 13, 2026 · Applies to the "守守 / Goldie" iOS
+          app (the "App")
+        </p>
 
-    <h2>9. 联系我们</h2>
-    <p>如对本政策有任何疑问，请联系：<a href="mailto:tonybingpoon@gmail.com">tonybingpoon@gmail.com</a></p>
-  </div>
+        <div class="hl">
+          In one sentence: all of your health data stays on your own phone. We
+          run no servers and do not collect, upload, or sell any of your data.
+        </div>
 
-  <div data-lang="en">
-    <p class="meta">Effective date: August 13, 2026 · Applies to the "守守 / Goldie" iOS app (the "App")</p>
+        <h2>1. What data do we collect?</h2>
+        <p>
+          None. The App has no account system, no servers, and no third-party
+          analytics or advertising SDKs. Everything you record — medication
+          schedules and dose history, seizure logs, photos of medical documents,
+          emergency contacts and family info, your profile — is stored on your
+          device using Apple's on-device database technology. The developer has
+          no access to it.
+        </p>
 
-    <div class="hl">In one sentence: all of your health data stays on your own phone. We run no servers and do not collect, upload, or sell any of your data.</div>
+        <h2>2. Apple Health (HealthKit)</h2>
+        <ul>
+          <li>
+            <strong>Read:</strong> with your explicit permission, the App may
+            read your sleep data, used solely on-device to help you spot
+            possible seizure triggers such as lack of sleep.
+          </li>
+          <li>
+            <strong>Write:</strong> with your explicit permission, the App may
+            save relaxation sessions as mindful minutes and seizures as fainting
+            records, so you can share them with your doctor.
+          </li>
+          <li>
+            Health data never leaves your device. It is never used for
+            advertising or marketing, never sold, and never used for any purpose
+            other than those described here. You can revoke access anytime in
+            the Health app.
+          </li>
+        </ul>
 
-    <h2>1. What data do we collect?</h2>
-    <p>None. The App has no account system, no servers, and no third-party analytics or advertising SDKs. Everything you record — medication schedules and dose history, seizure logs, photos of medical documents, emergency contacts and family info, your profile — is stored on your device using Apple's on-device database technology. The developer has no access to it.</p>
+        <h2>3. Sensors and device permissions</h2>
+        <ul>
+          <li>
+            <strong>Microphone:</strong> used only during relaxation exercises
+            to sense your breathing rhythm in real time. Audio is processed
+            on-device instantly and is never recorded, stored, or uploaded.
+          </li>
+          <li>
+            <strong>Motion sensors:</strong> used only while the App is open, to
+            detect possible falls and ask if you are okay.
+          </li>
+          <li>
+            <strong>Camera & photos:</strong> used only to capture or import
+            medical documents and to scan a family member's QR code. Photos stay
+            on your device.
+          </li>
+          <li>
+            <strong>Notifications:</strong> all reminders (medication, fall
+            check-ins, etc.) are local notifications generated on your device;
+            no server is involved.
+          </li>
+        </ul>
 
-    <h2>2. Apple Health (HealthKit)</h2>
-    <ul>
-      <li><strong>Read:</strong> with your explicit permission, the App may read your sleep data, used solely on-device to help you spot possible seizure triggers such as lack of sleep.</li>
-      <li><strong>Write:</strong> with your explicit permission, the App may save relaxation sessions as mindful minutes and seizures as fainting records, so you can share them with your doctor.</li>
-      <li>Health data never leaves your device. It is never used for advertising or marketing, never sold, and never used for any purpose other than those described here. You can revoke access anytime in the Health app.</li>
-    </ul>
+        <h2>4. Storage and deletion</h2>
+        <p>
+          All data is stored locally on your device (including the summary the
+          home-screen widget reads through an on-device shared container).
+          Deleting the App deletes all of its data. Note the App does not
+          currently offer cloud backup — please export anything you need before
+          uninstalling. Records you saved to Apple Health are managed by the
+          Health app and can be deleted there separately.
+        </p>
 
-    <h2>3. Sensors and device permissions</h2>
-    <ul>
-      <li><strong>Microphone:</strong> used only during relaxation exercises to sense your breathing rhythm in real time. Audio is processed on-device instantly and is never recorded, stored, or uploaded.</li>
-      <li><strong>Motion sensors:</strong> used only while the App is open, to detect possible falls and ask if you are okay.</li>
-      <li><strong>Camera & photos:</strong> used only to capture or import medical documents and to scan a family member's QR code. Photos stay on your device.</li>
-      <li><strong>Notifications:</strong> all reminders (medication, fall check-ins, etc.) are local notifications generated on your device; no server is involved.</li>
-    </ul>
+        <h2>5. Sharing and third parties</h2>
+        <p>
+          We do not share your data with anyone. The App contains no third-party
+          SDKs, analytics, or ad services, and makes no network requests in
+          normal use.
+        </p>
 
-    <h2>4. Storage and deletion</h2>
-    <p>All data is stored locally on your device (including the summary the home-screen widget reads through an on-device shared container). Deleting the App deletes all of its data. Note the App does not currently offer cloud backup — please export anything you need before uninstalling. Records you saved to Apple Health are managed by the Health app and can be deleted there separately.</p>
+        <h2>6. Children's privacy</h2>
+        <p>
+          The App is intended for a general audience and is not directed at
+          children under 13. Because data is stored entirely on-device, we do
+          not (and cannot) collect personal information from children. Minors
+          should use the App under a guardian's supervision.
+        </p>
 
-    <h2>5. Sharing and third parties</h2>
-    <p>We do not share your data with anyone. The App contains no third-party SDKs, analytics, or ad services, and makes no network requests in normal use.</p>
+        <h2>7. Medical disclaimer</h2>
+        <p>
+          The App is a health tracking tool and does not provide medical advice,
+          diagnosis, or treatment. Medication information in the App is for
+          reference only — always follow your doctor's instructions. In an
+          emergency, call your local emergency number immediately.
+        </p>
 
-    <h2>6. Children's privacy</h2>
-    <p>The App is intended for a general audience and is not directed at children under 13. Because data is stored entirely on-device, we do not (and cannot) collect personal information from children. Minors should use the App under a guardian's supervision.</p>
+        <h2>8. Changes to this policy</h2>
+        <p>
+          If this policy changes materially (for example, if cloud backup is
+          added in the future), we will announce it prominently in the App and
+          on this page, and any feature involving data transmission will only be
+          enabled with your consent.
+        </p>
 
-    <h2>7. Medical disclaimer</h2>
-    <p>The App is a health tracking tool and does not provide medical advice, diagnosis, or treatment. Medication information in the App is for reference only — always follow your doctor's instructions. In an emergency, call your local emergency number immediately.</p>
-
-    <h2>8. Changes to this policy</h2>
-    <p>If this policy changes materially (for example, if cloud backup is added in the future), we will announce it prominently in the App and on this page, and any feature involving data transmission will only be enabled with your consent.</p>
-
-    <h2>9. Contact</h2>
-    <p>Questions about this policy: <a href="mailto:tonybingpoon@gmail.com">tonybingpoon@gmail.com</a></p>
-  </div>
-</main>
-
-<footer>
-  <p><a href="index.html"><span data-lang="zh">守守 Goldie 官网</span><span data-lang="en">Goldie website</span></a> · © 2026 守守 Goldie · EpiCare</p>
-</footer>
-
-<script>
-function setLang(l){
-  document.documentElement.setAttribute('data-active', l);
-  document.documentElement.lang = l === 'zh' ? 'zh-Hans' : 'en';
-  document.getElementById('btn-zh').classList.toggle('active', l==='zh');
-  document.getElementById('btn-en').classList.toggle('active', l==='en');
-  try{localStorage.setItem('lang', l)}catch(e){}
-}
-var saved = null;
-try{saved = localStorage.getItem('lang')}catch(e){}
-setLang(saved || ((navigator.language||'').toLowerCase().indexOf('zh')===0 ? 'zh' : 'en'));
-</script>
-</body>
+        <h2>9. Contact</h2>
+        <p>
+          Questions about this policy:
+          <a href="mailto:tonybingpoon@gmail.com">tonybingpoon@gmail.com</a>
+        </p>
+      </div>
+    </main>
+    <footer>
+      <a href="index.html"
+        ><span data-lang="zh">← 返回 守守 Goldie</span
+        ><span data-lang="en">← Back to 守守 Goldie</span></a
+      >
+      <p>© 2026 守守 Goldie</p>
+    </footer>
+    <script src="language.js"></script>
+  </body>
 </html>
