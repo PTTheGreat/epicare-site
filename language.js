@@ -5,6 +5,12 @@
     const lang = value === "en" ? "en" : "zh";
     root.dataset.active = lang;
     root.lang = lang === "zh" ? "zh-Hans" : "en";
+    const title = document.querySelector("title");
+    const desc = document.querySelector('meta[name="description"]');
+    if (title?.dataset[`title${lang === "zh" ? "Zh" : "En"}`])
+      document.title = title.dataset[`title${lang === "zh" ? "Zh" : "En"}`];
+    if (desc?.dataset[`desc${lang === "zh" ? "Zh" : "En"}`])
+      desc.content = desc.dataset[`desc${lang === "zh" ? "Zh" : "En"}`];
     buttons.forEach((button) =>
       button.setAttribute(
         "aria-pressed",

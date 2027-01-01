@@ -1,0 +1,12 @@
+# 守守 Goldie
+
+> Goldie (守守) is an epilepsy care diary for iPhone by TokenDance: medication reminders and catch-ups, a quick seizure log, appointment notes, a care circle with emergency contacts, and breathing exercises. No account, no ads, no tracking. Health records stay on the user's device and the developer cannot see them. Goldie is a logging tool. It does not diagnose or give treatment advice and does not replace a doctor.
+
+## Pages
+
+- [Goldie home](https://goldie.tokendance.life/): what the app does, in Chinese and English
+- [Privacy policy](https://goldie.tokendance.life/privacy.html): what the app stores and where
+
+## Related
+
+- [TokenDance](https://tokendance.life/): the developer's other apps and guides
